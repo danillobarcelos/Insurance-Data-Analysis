@@ -1,0 +1,10 @@
+/venv
+
+.xlsx
+.csv
+.pbix
+
+__pycache__/
+*.pyc
+
+.vscode/
