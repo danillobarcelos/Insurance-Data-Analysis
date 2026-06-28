@@ -25,4 +25,4 @@ O código em Python lê a planilha Excel com colunas "Customer Name" e "Feedback
 ```bash
 pip install pandas openpyxl vaderSentiment
 python sentiment_analysis.py
-```
+```# Insurance-Data-Analysis
